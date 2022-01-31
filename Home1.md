@@ -22,7 +22,9 @@
 
 * NOTE: Remove commit id from raw link to be able to change variables without updating the `CONFIG_FILE_URL` in secrets. should be in this form:
 
-> https://gist.githubusercontent.com/username/gist-id/raw/config.env
+``https://gist.githubusercontent.com/username/gist-id/raw/config.env``
+***
+
 
 * You only need to restart your bot after editing config.env gist secret.
 
